@@ -3,6 +3,10 @@ A collection of matches with extra-ordinary or error prone situations that shoul
 
 Using stage links here to simplify checking. If you don't have access to stage get the matchId from the URL yourself.
 
+## Fake teams
+**[Street team](https://stage.hattrick.org/Club/Matches/Match.aspx?matchID=498912705)**
+**[Neighborhood team](https://stage.hattrick.org/Club/Matches/Match.aspx?matchID=497427936)**
+
 ## Walkover
 **[Walkover, Guest wins](https://stage.hattrick.org/Club/Matches/Match.aspx?matchID=337751730)**
 

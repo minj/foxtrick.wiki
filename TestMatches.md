@@ -26,9 +26,9 @@ Using stage links here to simplify checking. If you don't have access to stage g
 |:----|:---------------------|:------------------------------------------------------------------------------|
 |  21 | Player names in lineup | [Min. 0](https://stage.hattrick.org/Club/Matches/Match.aspx?matchID=353598573) |
 |  22 | Youth-team, players from neighborhood used | [Min. 0](https://stage.hattrick.org/Club/Matches/Match.aspx?matchID=59390005&isYouth=true) |
-|  25 | Regional derby       | url                                                                           |
-|  26 | Neutral ground       | url                                                                           |
-|  27 | Away is actually home | url                                                                           |
+|  25 | Regional derby       | [Min. 0](https://stage.hattrick.org/Club/Matches/Match.aspx?matchID=516708260)                                                                           |
+|  26 | Neutral ground       | [Min. 0](https://stage.hattrick.org/Club/Matches/Match.aspx?matchID=526415622)                                                                           |
+|  27 | Away is actually home | [Min. 0](https://stage.hattrick.org/Club/Matches/Match.aspx?matchID=469959811)                                                                           |
 |  30 | Spectators/venue - rain | [Min. 0](https://stage.hattrick.org/Club/Matches/Match.aspx?matchID=362215174) |
 |  31 | Spectators/venue - cloudy | [Min. 0](https://stage.hattrick.org/Club/Matches/Match.aspx?matchID=353598573) |
 |  32 | Spectators/venue - fair weather | [Min. 0](https://stage.hattrick.org/Club/Matches/match.aspx?MatchId=353482715) |

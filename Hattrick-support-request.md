@@ -92,6 +92,7 @@ Proposal:
 A lot of trouble comes from the fact that same things are done differently all over Hattrick.
 
 For example, we have quite a popular feature that turns main site menu into a drop down menu:
+
 ![MainMenuDropDown](http://i.imgur.com/nhaqlPk.png)
 
 It learns and fills up on the fly by traversing the DOM. However it requires quite a lot of hacks since the menu is different all over the place on each page. E.g. some links in `#sidebar` (right menu) are often wrapped in paragraphs or spans; useless `<br>` or other styling elements are used. You could make use of some consistent util functions for some things ;)

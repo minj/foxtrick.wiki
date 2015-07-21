@@ -20,7 +20,7 @@ Thank you for your time and consideration. Every little bit helps.
     - [Consistency is key](#consistency-is-key)
 - [Useful feature requests](#useful-feature-requests)
     - [Match type information on supported teams page](#match-type-information-on-supported-teams-page)
-    - [Salary and character in player lists](#salary-and-character-in-player-lists)
+    - [Salary and character in transfer search](#salary-and-character-in-transfer-search)
     - [Secondary team information on the forum](#secondary-team-information-on-the-forum)
 - [Other remarks](#other-remarks)
     - [Missing HTO filter in match archive](#missing-hto-filter-in-match-archive)
@@ -110,8 +110,8 @@ These requests are needed for extremely frequent user feature requests that woul
 
 Supported teams page includes links to next and previous match for each team. However, additional information about the matches (match type icon, most importantly) would be invaluable to enable filtering & sorting.
 
-### Salary and character in player lists
-We've been asked numerous times to include player salary and character on team player list and transfer search results. Using CHPP for each player in the latter case is extremely inefficient.
+### Salary and character in transfer search
+We've been asked numerous times to include player salary and character on transfer search result page. Using CHPP for each player in this case is extremely inefficient.
 
 ### Secondary team information on the forum
 People also want to see secondary team info on forum messages

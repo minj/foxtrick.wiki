@@ -198,7 +198,7 @@ Using stage links here to simplify checking. If you don't have access to stage g
 |  301 | SE: Technical suffers from rain | [Min. 39](https://stage.hattrick.org/Club/Matches/Match.aspx?matchID=362215174) |
 |  302 | SE: Powerful thrives in rain | url                                                                           |
 |  303 | SE: Technical thrives in sun | [Min. 30](https://stage.hattrick.org/Club/Matches/match.aspx?MatchId=353598582) |
-|  304 | SE: Powerful suffers from sun | [Min. 64](https://stage.hattrick.org/Club/Matches/match.aspx?MatchId=353482712) |
+|  304 | SE: Powerful suffers from sun | [Min. 51](https://stage.hattrick.org/Club/Matches/Match.aspx?matchId=530241274) |
 |  305 | SE: Quick loses in rain | [Min. 33](https://stage.hattrick.org/Club/Matches/Match.aspx?matchID=362215174) |
 |  306 | SE: Quick loses in sun | [Min. 50](https://stage.hattrick.org/Club/Matches/match.aspx?MatchId=362939338) |
 |  331 | Tactic Type: Pressing | [Min. 1](https://stage.hattrick.org/Club/Matches/Match.aspx?matchID=363068479) |

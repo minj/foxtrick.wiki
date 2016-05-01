@@ -57,8 +57,7 @@
 
 ### Chrome 49
 - Default params [2]
-
-### WHY U NO SUPPORT DESTRUCTURING?!?!
+- Destructuring
 
 ---
 - [1] Supported in SF7 o.0

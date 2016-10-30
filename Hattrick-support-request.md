@@ -46,7 +46,7 @@ Transfer compare helpfully lists the criteria used to develop the player list:
 
 ![TC criteria](https://i.imgur.com/aGhUNLR.png)
 
-We have an idea to list the original player (i. e. the one that is being compared to) attributes in a table alongside these criteria. However these are done using plain text nodes and are L10N-dependent.
+We have an idea to list the attributes of the original player (i. e. the one that is being compared to) in a table alongside these criteria. However these are done using plain text nodes and are L10N-dependent.
 
 First option would be creating this feature on the HT side. Barring that, it would be nice to wrap age and skill names in spans with distinct class names. E.g.:
 ```html
@@ -57,9 +57,9 @@ First option would be creating this feature on the HT side. Barring that, it wou
 These changes would make more features possible/bug-free or allow us to implement them without CHPP access. 
 
 ### Player data in match report (esp. NT)
-There are no avatars for NT teams in avatars.xml (ticket id #34855). Similarly, it is not possible to get their specialties unless fetching them one by one for each player.
-
-Generally speaking, match data from `#matchdata [id$="lblPlayerData"]` is very useful on the match report page. It would be nice to have specialty information here as well.
+- There are no avatars for NT teams in avatars.xml (ticket id #34855).
+- Similarly, it is not possible to get NT player specialties unless fetching them one by one for each player.
+- Generally speaking, match data from `#matchdata [id$="lblPlayerData"]` is very useful on the match report page. It would be nice to have specialty/avatar information here as well.
 
 ### Automatically redirect to Last played match
 Leaving matchID blank for the [old match lineup page](https://www.hattrick.org/goto.ashx?path=/Club/Matches/MatchLineup.aspx?MatchID=%26TeamID=672194) would redirect to the last played match. Trying the same with the [new match page](https://www.hattrick.org/goto.ashx?path=/Club/Matches/Match.aspx?matchID=%26SourceSystem=Hattrick%26TeamId=672194) leads to an error `Expected=matchID`.

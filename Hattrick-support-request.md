@@ -11,6 +11,7 @@ Thank you for your time and consideration. Every little bit helps.
 <!-- MarkdownTOC autolink=true bracket=round depth=3 -->
 
 - [NEW!!!](#new)
+    - [Short team names during HT-Live](#short-team-names-during-ht-live)
     - [Tactic rating in HT-Live](#tactic-rating-in-ht-live)
     - [Player data in match order interface](#player-data-in-match-order-interface)
     - [Player skills and attributes in transfer compare](#player-skills-and-attributes-in-transfer-compare)
@@ -36,6 +37,23 @@ Thank you for your time and consideration. Every little bit helps.
 
 ## NEW!!!
 These are new ideas/difficulties that came up since the list was first created.
+### Short team names during HT-Live
+During HT-Live HT header changes to display the short team name instead to accommodate for the long HT-Live link ('Right Now' feature).
+
+![TeamLinks](https://i.imgur.com/OavroN1.png)
+
+The team link in `#teamLinks` has a title attribute that is just perfect for displaying more information but instead it displays the same short team name there. The full team name there would be nice.
+
+Speaking of HT-Live, the new view seems to be adaptive to content and adjusts accordingly to sometimes display short team name or full team name otherwise:
+
+![short](https://i.imgur.com/zKYgxo6.png)
+![full](https://i.imgur.com/8pgQcpE.png)
+
+Problem is, those are just text nodes with no additional information or indication otherwise. This makes them practically impossible to match. This would be so much better:
+```html
+<span title="Strange quarks">Quarks</span>
+```
+
 ### Tactic rating in HT-Live
 Tactic rating is currently only specified in match event texts. However, this was historically an unavailable/hidden/unknown feature, meaning that not all languages use the available tactic rating.
 

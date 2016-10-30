@@ -14,6 +14,7 @@ Thank you for your time and consideration. Every little bit helps.
     - [Tactic rating in HT-Live](#tactic-rating-in-ht-live)
     - [Player data in match order interface](#player-data-in-match-order-interface)
     - [Player skills and attributes in transfer compare](#player-skills-and-attributes-in-transfer-compare)
+- [CHPP API enhancements](#chpp-api-enhancements)
 - [Changes that would be useful to reduce complexity/instability](#changes-that-would-be-useful-to-reduce-complexityinstability)
     - [Player data in match report \(esp. NT\)](#player-data-in-match-report-esp-nt)
     - [Automatically redirect to Last played match](#automatically-redirect-to-last-played-match)
@@ -58,6 +59,15 @@ First option would be creating this feature on the HT side. Barring that, it wou
 ```html
 <span class="pm">Playmaking</span> = <a href="/Help/Rules/AppDenominations.aspx?lt=skill&amp;ll=10#skill" class="skill">outstanding</a>
 ```
+
+## CHPP API enhancements
+We need MOAR data :smiley:
+- **youthtraining**: get current training and the one that was active during last match or by `matchID` even
+- **avatars**: avatars for NT `teamID`s are unavailable (throw errors); ability to get avatar by `playerID`
+- **playerdetails**: new field: `matchesCurrentTeam`
+- **players**: `TransferDetails`, `GoalsCurrentTeam` and `ArrivalDate` from **playerdetails**; `OwnerNotes` is curiously missing for **Seniors**; new field: `matchesCurrentTeam`.
+- **nationalplayers** is too bare, needs more fields from **players**, esp. `Specialty`; avatar info as well perhaps?
+- **search**: no youth support, esp. youth leagues
 
 ## Changes that would be useful to reduce complexity/instability
 These changes would make more features possible/bug-free or allow us to implement them without CHPP access. 

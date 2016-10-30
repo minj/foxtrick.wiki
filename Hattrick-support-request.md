@@ -11,6 +11,7 @@ Thank you for your time and consideration. Every little bit helps.
 <!-- MarkdownTOC autolink=true bracket=round depth=3 -->
 
 - [NEW!!!](#new)
+    - [Tactic rating in HT-Live](#tactic-rating-in-ht-live)
     - [Player data in match order interface](#player-data-in-match-order-interface)
     - [Player skills and attributes in transfer compare](#player-skills-and-attributes-in-transfer-compare)
 - [Changes that would be useful to reduce complexity/instability](#changes-that-would-be-useful-to-reduce-complexityinstability)
@@ -34,6 +35,11 @@ Thank you for your time and consideration. Every little bit helps.
 
 ## NEW!!!
 These are new ideas/difficulties that came up since the list was first created.
+### Tactic rating in HT-Live
+Tactic rating is currently only specified in match event texts. However, this was historically an unavailable/hidden/unknown feature, meaning that not all languages use the available tactic rating.
+
+It would be nice to list the tactical rating somewhere separately in the UI. This is especially true for the old HT-Live since it is still available as an option via HT settings.
+
 ### Player data in match order interface
 `ht.playerManager.players` array in Match Order interface has a lot of useful data we can use:
 

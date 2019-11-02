@@ -65,7 +65,7 @@ First option would be creating this feature on the HT side. Barring that, it wou
 ## CHPP API enhancements
 We need MOAR data :smiley:
 - **youthtraining**: get current training and the one that was active during last match or by `matchID` even
-- **avatars**: avatars for NT `teamID`s are unavailable (throw errors); ability to get avatar by `playerID`
+- **avatars**: ability to get avatar by `playerID`
 - **playerdetails**: new field: `matchesCurrentTeam`
 - **players**: `TransferDetails`, `GoalsCurrentTeam` and `ArrivalDate` from **playerdetails**; `OwnerNotes` is curiously missing for **Seniors**; new field: `matchesCurrentTeam`.
 - **nationalplayers** is too bare, needs more fields from **players**, esp. `Specialty`; avatar info as well perhaps?
@@ -75,7 +75,6 @@ We need MOAR data :smiley:
 These changes would make more features possible/bug-free or allow us to implement them without CHPP access. 
 
 ### Player data in match report (esp. NT)
-- There are no avatars for NT teams in avatars.xml (ticket id #34855).
 - Similarly, it is not possible to get NT player specialties unless fetching them one by one for each player.
 - Generally speaking, match data from `#matchdata [id$="lblPlayerData"]` is very useful on the match report page. It would be nice to have specialty/avatar information here as well.
 

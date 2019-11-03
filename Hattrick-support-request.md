@@ -1,6 +1,6 @@
 # Request for small Hattrick enhancements
 
-Last modified: 2019-11-03 14:02:26+0100
+Last modified: 2019-11-03 14:09:35+0100
 
 ---
 
@@ -30,8 +30,8 @@ Thank you for your time and consideration. Every little bit helps.
     - [Player character in transfer search](#player-character-in-transfer-search)
     - [Secondary team information on the forum](#secondary-team-information-on-the-forum)
   - [Old view support](#old-view-support)
-    - [Player data in match order interface](#player-data-in-match-order-interface)
-    - [Player data in match report (esp. NT)](#player-data-in-match-report-esp-nt)
+    - [Player data in old match order interface](#player-data-in-old-match-order-interface)
+    - [Player data in classic match report (esp. NT)](#player-data-in-classic-match-report-esp-nt)
     - [Salary & character in transfer search (classic page)](#salary--character-in-transfer-search-classic-page)
 
 <!-- /TOC -->
@@ -65,7 +65,7 @@ These are small things that prevent implementation of useful things.
 
 Mother club bonus is completely missing here and in the JSON data. Would it be possible to add it?
 
-Same situation in [old match order interface](#player-data-in-match-order-interface).
+Same situation in [old match order interface](#player-data-in-old-match-order-interface).
 
 ### Tactic rating in HT-Live
 
@@ -160,7 +160,7 @@ People also want to see secondary team info on forum messages.
 These functions only touch the old HT interface that is still supported by FT.
 It would be understandable if HTs no longer want to touch these features.
 
-### Player data in match order interface
+### Player data in old match order interface
 
 `ht.playerManager.players` array in Match Order interface has a lot of useful data we can use:
 
@@ -169,7 +169,7 @@ It would be understandable if HTs no longer want to touch these features.
 However, one distinct information is curiously missing: mother club bonus.
 Would it be possible to add it?
 
-### Player data in match report (esp. NT)
+### Player data in classic match report (esp. NT)
 
 - It is not possible to get NT player specialties unless fetching them one by one for each player.
 - Generally speaking, match data from `#matchdata [id$="lblPlayerData"]` is very useful

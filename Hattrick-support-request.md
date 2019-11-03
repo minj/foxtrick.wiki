@@ -1,6 +1,6 @@
 # Request for small Hattrick enhancements
 
-Last modified: 2019-11-03 14:34:15+0100
+Last modified: 2019-11-03 14:36:45+0100
 
 ---
 
@@ -46,6 +46,8 @@ Default HT logic can be incomaptible with default FT logic at times.
 And in some cases workarounds are impractical/infeasable.
 
 ### mat-slider widget broken in RTL mode
+
+![Broken mat-slider](https://i.imgur.com/ytmvbEP.png)
 
 When a user has RTL language, rather than using `mat-slider-axis-inverted` class
 `[dir="rtl"]` should be set on the container.

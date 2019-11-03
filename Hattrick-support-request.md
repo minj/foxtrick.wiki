@@ -1,6 +1,6 @@
 # Request for small Hattrick enhancements
 
-Last modified: 2019-11-03 14:09:35+0100
+Last modified: 2019-11-03 14:34:15+0100
 
 ---
 
@@ -17,6 +17,8 @@ Thank you for your time and consideration. Every little bit helps.
 
 - [Request for small Hattrick enhancements](#request-for-small-hattrick-enhancements)
   - [TOC](#toc)
+  - [Induced bugs](#induced-bugs)
+    - [mat-slider widget broken in RTL mode](#mat-slider-widget-broken-in-rtl-mode)
   - [CHPP API enhancements](#chpp-api-enhancements)
   - [Feature blockers](#feature-blockers)
     - [Mother club info in match order page](#mother-club-info-in-match-order-page)
@@ -37,6 +39,33 @@ Thank you for your time and consideration. Every little bit helps.
 <!-- /TOC -->
 
 ---
+
+## Induced bugs
+
+Default HT logic can be incomaptible with default FT logic at times.
+And in some cases workarounds are impractical/infeasable.
+
+### mat-slider widget broken in RTL mode
+
+When a user has RTL language, rather than using `mat-slider-axis-inverted` class
+`[dir="rtl"]` should be set on the container.
+
+The widget supports both and is not CSS-only. Working around it with JS is impractical due to angular.
+
+```diff
+--- before
++++ after
+@@ -1,7 +1,7 @@
+-<div _ngcontent-c0="" class="relative">
++<div _ngcontent-c0="" class="relative" dir="rtl">
+   <span _ngcontent-c0="" class="tr-slider-val"><!-- elided --></span>
+   <ht-average _ngcontent-c0="" _nghost-c2=""><!-- elided --></ht-average>
+-  <mat-slider _ngcontent-c0="" class="tr-slider tr-slider-double-value mat-slider mat-accent mat-slider-horizontal mat-slider-axis-inverted">
++  <mat-slider _ngcontent-c0="" class="tr-slider tr-slider-double-value mat-slider mat-accent mat-slider-horizontal">
+     <!-- elided -->
+   </mat-slider>
+ </div>
+```
 
 ## CHPP API enhancements
 

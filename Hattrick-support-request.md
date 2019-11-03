@@ -1,5 +1,9 @@
 # Request for small Hattrick enhancements
 
+Last modified: 2019-11-03 14:02:26+0100
+
+---
+
 It would be a huge help for Foxtrick team if some things were implemented on the HT side.
 
 Admittedly, this is a rather large list that need not be done at once or even fully completed to be useful.

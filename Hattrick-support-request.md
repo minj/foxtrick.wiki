@@ -34,7 +34,7 @@ Thank you for your time and consideration. Every little bit helps.
     - [Player data in old match order interface](#player-data-in-old-match-order-interface)
     - [Player data in classic match report (esp. NT)](#player-data-in-classic-match-report-esp-nt)
     - [Salary & character in transfer search (classic page)](#salary--character-in-transfer-search-classic-page)
-  - [DONE \o/](#done-\o)
+  - [DONE :+1:](#done-1)
     - [Match type information on supported teams page](#match-type-information-on-supported-teams-page)
 
 <!-- /TOC -->
@@ -202,7 +202,7 @@ Using CHPP for each player in this case is extremely inefficient.
 
 ---
 
-## DONE \o/
+## DONE :+1:
 
 ### Match type information on supported teams page
 

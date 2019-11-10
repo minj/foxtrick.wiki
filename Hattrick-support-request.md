@@ -1,6 +1,6 @@
 # Request for small Hattrick enhancements
 
-Last modified: 2019-11-03 14:36:45+0100
+**Last modified**: 2019-11-03 14:36:45+0100
 
 ---
 
@@ -28,13 +28,14 @@ Thank you for your time and consideration. Every little bit helps.
     - [Automatically redirect to Last played match](#automatically-redirect-to-last-played-match)
     - [HTOIntegrated teamIDs in HeadToHead](#htointegrated-teamids-in-headtohead)
   - [Prohibitively expensive data access](#prohibitively-expensive-data-access)
-    - [Match type information on supported teams page](#match-type-information-on-supported-teams-page)
     - [Player character in transfer search](#player-character-in-transfer-search)
     - [Secondary team information on the forum](#secondary-team-information-on-the-forum)
   - [Old view support](#old-view-support)
     - [Player data in old match order interface](#player-data-in-old-match-order-interface)
     - [Player data in classic match report (esp. NT)](#player-data-in-classic-match-report-esp-nt)
     - [Salary & character in transfer search (classic page)](#salary--character-in-transfer-search-classic-page)
+  - [DONE 🎆](#done-🎆)
+    - [Match type information on supported teams page](#match-type-information-on-supported-teams-page)
 
 <!-- /TOC -->
 
@@ -160,18 +161,6 @@ Alternatively, HT team IDs could be added somewhere else in HTML, of course.
 These requests are needed for extremely frequent user feature requests
 that would require a lot of CHPP access
 
-### Match type information on supported teams page
-
-![Next match link](https://i.imgur.com/beo1kop.png)
-
-[Supported teams page](https://www.hattrick.org/goto.ashx?path=/Club/Supporters/)
-includes links to next and previous match for each team.
-
-However, additional information about the matches (match type icon, most importantly)
-would be invaluable to enable filtering & sorting.
-
-These data are completely unavailable on [your supporters page](https://www.hattrick.org/goto.ashx?path=/Club/Supporters/?actionType=mysupporters).
-
 ### Player character in transfer search
 
 We've been asked numerous times to include player character on transfer search result page.
@@ -210,3 +199,21 @@ Would it be possible to add it?
 
 We've been asked numerous times to include player salary and character on transfer search result page.
 Using CHPP for each player in this case is extremely inefficient.
+
+---
+
+## DONE 🎆
+
+### Match type information on supported teams page
+
+![Next match link](https://i.imgur.com/beo1kop.png)
+
+[Supported teams page](https://www.hattrick.org/goto.ashx?path=/Club/Supporters/)
+includes links to next and previous match for each team.
+
+However, additional information about the matches (match type icon, most importantly)
+would be invaluable to enable filtering & sorting.
+
+Updated view:
+
+![Updated info](https://user-images.githubusercontent.com/1035523/68144135-45255400-ff33-11e9-9161-ce40b97282a2.png)

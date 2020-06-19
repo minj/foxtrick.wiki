@@ -1,6 +1,6 @@
 # Request for small Hattrick enhancements
 
-**Last modified:** 2020-06-19 08:20:05+0200
+**Last modified:** 2020-06-19 13:02:08+0200
 
 ---
 
@@ -24,15 +24,15 @@ Thank you for your time and consideration. Every little bit helps.
     - [Player skills and attributes in transfer compare](#player-skills-and-attributes-in-transfer-compare)
   - [High complexity/instability features](#high-complexityinstability-features)
     - [Automatically redirect to Last played match](#automatically-redirect-to-last-played-match)
-    - [HTOIntegrated teamIDs in HeadToHead](#htointegrated-teamids-in-headtohead)
   - [Prohibitively expensive data access](#prohibitively-expensive-data-access)
     - [Player character in transfer search](#player-character-in-transfer-search)
     - [Secondary team information on the forum](#secondary-team-information-on-the-forum)
-  - [Old view support](#old-view-support)
+  - [Classic view support](#classic-view-support)
     - [Tactic rating in old HT-Live](#tactic-rating-in-old-ht-live)
     - [Player data in old match order interface](#player-data-in-old-match-order-interface)
     - [Player data in classic match report (esp. NT)](#player-data-in-classic-match-report-esp-nt)
     - [Salary & character in transfer search (classic page)](#salary--character-in-transfer-search-classic-page)
+    - [HTOIntegrated teamIDs in HeadToHead](#htointegrated-teamids-in-headtohead)
   - [DONE :+1:](#done-1)
     - [Match type information on supported teams page](#match-type-information-on-supported-teams-page)
     - [Mother club info](#mother-club-info)
@@ -120,19 +120,6 @@ leads to an error `Expected=matchID`.
 
 It would be nice to have this functionality for the newer match lineup pages as well.
 
-### HTOIntegrated teamIDs in HeadToHead
-
-**TODO:** double check this for new H2H
-
-When you go to a HTH tab (e. g. `Latest matches`) [for a tournament match](https://www.hattrick.org/goto.ashx?path=/Club/Matches/LatestMatches.aspx?MatchID=9716728%26TeamID=672194%26HomeTeamID=7504003%26AwayTeamID=7504012%26SourceSystem=HTOIntegrated%26View=LatestMatches%26BrowseIDs=)
-the tab link uses tournament teamIDs, e. g. `HomeTeamID=7504003` (my teamID is actually `672194`).
-
-We'd like to use real `HomeTeamID` and `AwayTeamID` values on HTH.
-My testing indicates the actual teamID values are not really needed (can be `0`) for HT
-to show the correct match list. Other tabs break though.
-
-Alternatively, HT team IDs could be added somewhere else in HTML, of course.
-
 ---
 
 ## Prohibitively expensive data access
@@ -154,7 +141,7 @@ People also want to see secondary team info on forum messages.
 
 ---
 
-## Old view support
+## Classic view support
 
 These functions only touch the old HT interface that is still supported by FT.
 It would be understandable if HTs no longer want to touch these features.
@@ -176,7 +163,6 @@ It would be nice to list the tactical rating somewhere separately in the UI.
 However, one distinct information is curiously missing: mother club bonus.
 Would it be possible to add it?
 
-
 ### Player data in classic match report (esp. NT)
 
 - It is not possible to get NT player specialties unless fetching them one by one for each player.
@@ -187,6 +173,17 @@ Would it be possible to add it?
 
 We've been asked numerous times to include player salary and character on transfer search result page.
 Using CHPP for each player in this case is extremely inefficient.
+
+### HTOIntegrated teamIDs in HeadToHead
+
+When you go to a HTH tab (e. g. `Latest matches`) [for a tournament match](https://www.hattrick.org/goto.ashx?path=/Club/Matches/Match.Classic.aspx%3FmatchID%3D18823327%26SourceSystem%3DHTOIntegrated%26TeamId%3D672194%26UpdateViewedReport%3DTrue)
+the tab link uses tournament teamIDs, e. g. `HomeTeamID=7504003` (my teamID is actually `672194`).
+
+We'd like to use real `HomeTeamID` and `AwayTeamID` values on HTH.
+My testing indicates the actual teamID values are not really needed (can be `0`) for HT
+to show the correct match list. Other tabs break though.
+
+Alternatively, HT team IDs could be added somewhere else in HTML, of course.
 
 ---
 

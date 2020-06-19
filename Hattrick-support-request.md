@@ -1,6 +1,6 @@
 # Request for small Hattrick enhancements
 
-**Last modified**: 2019-11-03 14:36:45+0100
+**Last modified:** 2020-06-19 08:20:05+0200
 
 ---
 
@@ -21,8 +21,6 @@ Thank you for your time and consideration. Every little bit helps.
     - [mat-slider widget broken in RTL mode](#mat-slider-widget-broken-in-rtl-mode)
   - [CHPP API enhancements](#chpp-api-enhancements)
   - [Feature blockers](#feature-blockers)
-    - [Mother club info in match order page](#mother-club-info-in-match-order-page)
-    - [Tactic rating in HT-Live](#tactic-rating-in-ht-live)
     - [Player skills and attributes in transfer compare](#player-skills-and-attributes-in-transfer-compare)
   - [High complexity/instability features](#high-complexityinstability-features)
     - [Automatically redirect to Last played match](#automatically-redirect-to-last-played-match)
@@ -31,11 +29,14 @@ Thank you for your time and consideration. Every little bit helps.
     - [Player character in transfer search](#player-character-in-transfer-search)
     - [Secondary team information on the forum](#secondary-team-information-on-the-forum)
   - [Old view support](#old-view-support)
+    - [Tactic rating in old HT-Live](#tactic-rating-in-old-ht-live)
     - [Player data in old match order interface](#player-data-in-old-match-order-interface)
     - [Player data in classic match report (esp. NT)](#player-data-in-classic-match-report-esp-nt)
     - [Salary & character in transfer search (classic page)](#salary--character-in-transfer-search-classic-page)
   - [DONE :+1:](#done-1)
     - [Match type information on supported teams page](#match-type-information-on-supported-teams-page)
+    - [Mother club info](#mother-club-info)
+    - [CHPP](#chpp)
 
 <!-- /TOC -->
 
@@ -74,14 +75,9 @@ The widget supports both and is not CSS-only. Working around it with JS is impra
 
 We need MOAR data 😈
 
-- **players**:
-  - `TransferDetails`, `GoalsCurrentTeam` and `ArrivalDate` from **playerdetails**;
-  - `OwnerNotes` is curiously missing for **Seniors**;
-  - new field: `matchesCurrentTeam`.
 - **nationalplayers** is too bare
   - needs more fields from **players**, esp. `Specialty`;
   - avatar info as well perhaps?
-- **playerdetails**: new field: `matchesCurrentTeam`
 - **youthtraining**: get current training and the one that was active during last match or by `matchID`
 - **avatars**: ability to get avatar by `playerID`
 
@@ -90,25 +86,6 @@ We need MOAR data 😈
 ## Feature blockers
 
 These are small things that prevent implementation of useful things.
-
-### Mother club info in match order page
-
-![Player card](https://i.imgur.com/mUrm6ls.png)
-
-Mother club bonus is completely missing here and in the JSON data. Would it be possible to add it?
-
-Same situation in [old match order interface](#player-data-in-old-match-order-interface).
-
-### Tactic rating in HT-Live
-
-Tactic rating is currently only specified in match event texts.
-However, this was historically an unavailable/hidden/unknown feature,
-meaning that not all languages use the available tactic rating.
-
-It would be nice to list the tactical rating somewhere separately in the UI.
-This is especially true for the old HT-Live since it is still available as an option via HT settings.
-
-This applies to **both new and old HT-Live**.
 
 ### Player skills and attributes in transfer compare
 
@@ -145,6 +122,8 @@ It would be nice to have this functionality for the newer match lineup pages as 
 
 ### HTOIntegrated teamIDs in HeadToHead
 
+**TODO:** double check this for new H2H
+
 When you go to a HTH tab (e. g. `Latest matches`) [for a tournament match](https://www.hattrick.org/goto.ashx?path=/Club/Matches/LatestMatches.aspx?MatchID=9716728%26TeamID=672194%26HomeTeamID=7504003%26AwayTeamID=7504012%26SourceSystem=HTOIntegrated%26View=LatestMatches%26BrowseIDs=)
 the tab link uses tournament teamIDs, e. g. `HomeTeamID=7504003` (my teamID is actually `672194`).
 
@@ -180,6 +159,14 @@ People also want to see secondary team info on forum messages.
 These functions only touch the old HT interface that is still supported by FT.
 It would be understandable if HTs no longer want to touch these features.
 
+### Tactic rating in old HT-Live
+
+Tactic rating is currently only specified in match event texts.
+However, this was historically an unavailable/hidden/unknown feature,
+meaning that not all languages use the available tactic rating.
+
+It would be nice to list the tactical rating somewhere separately in the UI.
+
 ### Player data in old match order interface
 
 `ht.playerManager.players` array in Match Order interface has a lot of useful data we can use:
@@ -188,6 +175,7 @@ It would be understandable if HTs no longer want to touch these features.
 
 However, one distinct information is curiously missing: mother club bonus.
 Would it be possible to add it?
+
 
 ### Player data in classic match report (esp. NT)
 
@@ -217,3 +205,17 @@ would be invaluable to enable filtering & sorting.
 Updated view:
 
 ![Updated info](https://user-images.githubusercontent.com/1035523/68144135-45255400-ff33-11e9-9161-ce40b97282a2.png)
+
+### Mother club info
+
+![Player card](https://i.imgur.com/mUrm6ls.png)
+
+Mother club bonus is completely missing here and in the JSON data. Would it be possible to add it?
+
+### CHPP
+
+- **players**:
+  - `TransferDetails`, `GoalsCurrentTeam` and `ArrivalDate` from **playerdetails**;
+  - `OwnerNotes` is curiously missing for **Seniors**;
+  - new field: `matchesCurrentTeam`.
+- **playerdetails**: new field: `matchesCurrentTeam`
